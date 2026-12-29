@@ -1,0 +1,11 @@
+{
+  "name": "dimx-site-creator",
+  "description": "Transforma a ideia de um site em um site pronto e publicado, para times de marketing: confere as skills de design, faz o briefing, constrói em Next.js, publica na Vercel e conecta Resend e Neon quando o site precisa.",
+  "author": {
+    "name": "DIMX",
+    "url": "https://dimx.one"
+  },
+  "homepage": "https://github.com/eudanielvieira/dimx-site-creator",
+  "repository": "https://github.com/eudanielvieira/dimx-site-creator",
+  "keywords": ["marketing", "site", "landing-page", "nextjs", "vercel", "resend", "neon", "design"]
+}

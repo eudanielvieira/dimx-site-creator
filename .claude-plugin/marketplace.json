@@ -1,0 +1,16 @@
+{
+  "name": "dimx",
+  "description": "Skills da DIMX para o Claude. DIMX Site Creator: da ideia ao site no ar, para times de marketing.",
+  "owner": {
+    "name": "DIMX",
+    "url": "https://dimx.one"
+  },
+  "plugins": [
+    {
+      "name": "dimx-site-creator",
+      "source": "./",
+      "description": "Transforma a ideia de um site em um site pronto e publicado: confere as skills de design, faz o briefing, constrói em Next.js, publica na Vercel e conecta Resend e Neon quando o site precisa.",
+      "category": "design"
+    }
+  ]
+}
